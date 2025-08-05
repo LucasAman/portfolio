@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio de Lucas Aman">
+    <meta name="keywords" content="portafolio, Lucas Aman, desarrollador web">
+    <link rel="stylesheet" href="styles.css">
+    <script src="index.js"></script>
+    <title>PortFolio Lucas Aman</title>
+</head>
+<body>
+    <header class="header">
+        <div class="logo-nom">
+            <img src="./img/img2logo.jpg" alt="Logo Lucas Aman" class="logo">
+            <h1>Portfolio Lucas Aman</h1>
+        </div>
+        
+        <nav>
+            <ul>
+                <li><a href="#sobre_mi">Sobre mí</a></li>
+                <li><a href="#projectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="proyectos section" id="proyectos">
+        <h2>Proyectos</h2>
+        <div class="cuad_proy">
+            <article class="proyecto">
+                <h3>Landing Page de Restaurante</h3>
+                <p>Desarrollé una landing page para un restaurante panorámico, incluyendo secciones de galería, eventos y contacto.</p>
+                <a href="https://github.com/LucasAman/proyecto-restaurante" target="_blank">Ver en GitHub</a>
+                <a href="https://lucasaman.github.io/proyecto-restaurante" target="_blank">Ver online</a>
+            </article>
+            <article class="proyecto">
+                <h3>Landing page Pasteleria La Nona</h3>
+                <p>Este proyecto es de prueba, trabajando con HTML, CSS, incluyendo una galeria de imagenes</p>
+                <a href="#" target="_blank">Ver en GitHub</a>
+                <a href="#" target="_blank">Ver online</a>
+            </article>
+            <article class="proyecto">
+                <h3>Proyecto Academico</h3>
+                <p>Proyecto realizado en el primer año de la tecnicatura de desarrollador de software</p>
+                <a href="#">Ver GitHub</a>
+            </article>
+        </div>
+    </section>
+    <section class="section" id="sobre_mi">
+        <h2>Sobre mí</h2>
+        <p>Soy Lucas Aman, un apasionado del desarrollo web. Me especializo en crear sitios web atractivos y funcionales.</p>
+        <p>Actualmente estoy estudiando la tecnicatura de Desarrollador de Software en “Escuela Superior de Comercio N° 49 “Cap. Gral. J. J. de Urquiza”.</p>
+    </section>
+    <section class="section" id="contacto">
+        <h2>Contacto</h2>
+        <form action="#" method="post"> <!-- Cambiar el # por https://-->
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje" required></textarea>
+            <button type="submit">Enviar</button>   
+        </form>
+    </section>
+    <footer class="footer">
+        <p>&copy; 2025 Lucas Aman. Todos los derechos reservados.</p>
+        <p>Desarrollado por Lucas Aman</p>
+        <div class="social-links">
+            <a href="#" target="_blank">LinkedIn</a>
+            <a href="#" target="_blank">GitHub</a>
+            <a href="#" target="_blank">Instagram</a>
+        </div>
+
+    </footer>
+</body>
+</html>
